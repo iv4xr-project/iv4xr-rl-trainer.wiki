@@ -13,4 +13,4 @@ With around 1 million interactions with the environment, we manage to learn succ
 
 ## Illustration
 
-<Video to add>
+https://github.com/iv4xr-project/iv4xr-rl-trainer/wiki/videos/4guards_maze_td3.mp4
