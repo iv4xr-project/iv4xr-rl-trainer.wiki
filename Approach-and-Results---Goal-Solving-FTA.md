@@ -13,4 +13,6 @@ With around 1 million interactions with the environment, we manage to learn succ
 
 ## Illustration
 
+In this video, we can see several test episodes of the (red unit) trained agent in the maze environment with 4 guards. It is able to adapt to different starting positions of itself and the guards. Sometimes the position of the agent seems to overlap with the guards (blue units) field of view, but the intruder is using the walls to hide from the guards. The visualization of the field of view does not consider occlusions with the walls, whereas their detection model does. 
+
 https://github.com/iv4xr-project/iv4xr-rl-trainer/wiki/videos/4guards_maze_td3.mp4
