@@ -13,4 +13,9 @@ Our current implementation of QDRL is capable of outputting multiple successful 
 
 ## Illustration
 
+In this video, we can see the state of the QDRL agent population at 3 key stages of the training progress.
+For each of these 3 stages, we see two successive views of trajectories:
+- The first one with all the agents of the population.
+- The second one with the most promising agents selected by our implementation of the algorithm.
+
 https://github.com/iv4xr-project/iv4xr-rl-trainer/wiki/videos/empty_maze_qdrl.mp4
