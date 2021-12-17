@@ -13,4 +13,4 @@ Our current implementation of QDRL is capable of outputting multiple successful 
 
 ## Illustration
 
-<Video to add>
+https://github.com/iv4xr-project/iv4xr-rl-trainer/wiki/videos/empty_maze_qdrl.mp4
